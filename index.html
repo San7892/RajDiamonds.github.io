@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandya Heritage Jewellery Exhibition</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for social media -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Tailwind Configuration */
+        tailwind.config {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-gold': '#B8860B', /* DarkGold/Jewel Gold */
+                        'secondary-ruby': '#8B0000', /* Dark Red for accents */
+                        'bg-deep': '#0D1117', /* Dark background */
+                        'text-light': '#F5F5DC', /* Beige/Cream for readability */
+                    }
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
+                    }
+                    backgroundImage: {                        
+                        'hero-pattern': 'linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url("C:\Users\Lenovo\Desktop\web\bgimage.jpg")',
+                    }
+                }
+            }
+        }
+        /* Custom scrollbar for aesthetics */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #1f2937;
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: #B8860B;
+            border-radius: 20px;
+        }
+        
+        .icon-size-24 {
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+<body  class="bg-bg-deep text-text-light font-sans antialiased"  >
+
+    <!-- Header / Hero Section -->
+    <header class="bg-hero-pattern bg-cover bg-center h-screen flex items-center justify-center text-center p-4" >
+        <div class="max-w-4xl space-y-8 bg-black bg-opacity-50 p-8 md:p-12 rounded-xl shadow-2xl backdrop-blur-sm">
+            <!-- H1: Title -->
+            <h1 class="text-5xl md:text-7xl font-display font-bold text-primary-gold leading-tight tracking-wider">
+                Join Us for A Special Heritage Jewellery Exhibition at Mandya
+            </h1>
+            
+            <!-- Event Details -->
+            <div class="text-xl md:text-2xl font-sans space-y-2 text-text-light">
+                <p>
+                    <span class="font-bold text-secondary-ruby">Dates:</span> November 18th - 19th
+                </p>
+                <p>
+                    <span class="font-bold text-secondary-ruby">Time:</span> 10:00 AM - 8:00 PM (Daily)
+                </p>
+                <p>
+                    <span class="font-bold text-secondary-ruby">Venue:</span> Gandhi Bhavan Mandya
+                </p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6 pt-4">
+                <button onclick="document.getElementById('registration-form').scrollIntoView({ behavior: 'smooth' });"
+                        class="px-8 py-3 text-lg font-bold uppercase tracking-wider rounded-full shadow-lg transition duration-300 transform hover:scale-105
+                               bg-primary-gold text-bg-deep border-2 border-primary-gold hover:bg-yellow-700 hover:text-white">
+                    Register Now
+                </button>
+                <a href="https://maps.google.com/?q=Gandhi+Bhavan+Mandya" target="_blank"
+                   class="px-8 py-3 text-lg font-bold uppercase tracking-wider rounded-full shadow-lg transition duration-300 transform hover:scale-105
+                          bg-transparent text-primary-gold border-2 border-primary-gold hover:bg-primary-gold hover:text-bg-deep text-center">
+                    Get Directions
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section: Why Attend? (Value Proposition) -->
+    <section class="py-16 md:py-24 px-4 bg-gray-900 border-t border-b border-primary-gold/30">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-display font-bold text-center text-primary-gold mb-10">
+                Why Attend?
+            </h2>
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h3 class="text-3xl font-display font-semibold text-text-light">
+                    More Than Just Jewellery - It's an Experience.
+                </h3>
+                <p class="text-lg text-gray-300 leading-relaxed">
+                    The Mandya Heritage Diamond Jewellery Exhibition is an unparalleled opportunity for
+                    connoisseurs and enthusiasts alike to immerse themselves in the beauty and grandeur of
+                    traditional Indian diamond jewellery. Whether you're looking for a timeless heirloom, a unique
+                    gift, or simply wish to admire magnificent artistry, this exhibition promises an unforgettable
+                    experience. Be among the first to explore our latest designs and connect with the heritage
+                    that makes Mandya's jewellery truly special.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Featured Collections -->
+    <section class="py-16 md:py-24 px-4 bg-bg-deep">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-display font-bold text-center text-primary-gold mb-16">
+                Featured Collections
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 md:gap-12">
+                <!-- Collection 1 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-primary-gold/50 hover:shadow-primary-gold/40 transition duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-2xl font-display font-bold text-secondary-ruby mb-3">The Royal Ambar Collection</h3>
+                    <p class="text-gray-300">
+                        Inspired by the majestic Dasara elephant, these pieces feature intricate designs with vibrant rubies and emeralds, embodying regal splendor.
+                    </p>
+                    <img src="ambar.jpg" alt="Image of Royal Ambar Collection" class="mt-4 w-full h-auto rounded-lg object-cover">
+                </div>
+
+                <!-- Collection 2 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-primary-gold/50 hover:shadow-primary-gold/40 transition duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-2xl font-display font-bold text-secondary-ruby mb-3">Bridal Radiance</h3>
+                    <p class="text-gray-300">
+                        A breathtaking selection of bridal sets, meticulously designed to make your special day truly unforgettable and illuminate your celebration.
+                    </p>
+                    <img src="bangales.jpg" alt="Image of Bridal Radiance Collection" class="mt-4 w-full h-auto rounded-lg object-cover">
+                </div>
+
+                <!-- Collection 3 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-primary-gold/50 hover:shadow-primary-gold/40 transition duration-300 transform hover:-translate-y-1">
+                    <h3 class="text-2xl font-display font-bold text-secondary-ruby mb-3">Everyday Elegance</h3>
+                    <p class="text-gray-300">
+                        Subtle yet sophisticated pieces perfect for daily wear or special occasions, combining modern sensibility with timeless appeal.
+                    </p>
+                    <img src="neck.jpg" alt="Image of Everyday Elegance Collection" class="mt-4 w-full h-auto rounded-lg object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Section: Registration Form (Call to Action) -->
+    <section id="registration-form" class="py-16 md:py-24 px-4 bg-secondary-ruby/10 border-t border-b border-secondary-ruby">
+        <div class="max-w-2xl mx-auto bg-gray-800 p-8 md:p-12 rounded-xl shadow-2xl border-2 border-primary-gold">
+            <h2 class="text-4xl font-display font-bold text-center text-primary-gold mb-3">
+                Register Your Interest
+            </h2>
+            <p class="text-center text-lg text-gray-300 mb-8">
+                Secure your spot at this exclusive exhibition. Register now to receive event updates, special offers, and a complimentary catalogue upon arrival.
+            </p>
+
+            <form id="interest-form" class="space-y-6">
+                <!-- Name Field -->
+                <div>
+                    <label for="name" class="block text-sm font-medium text-text-light mb-2">Name:</label>
+                    <input type="text" id="name" name="name" required
+                           class="w-full px-4 py-3 rounded-lg border-2 border-primary-gold/50 bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-gold transition duration-150"
+                           placeholder="Your Full Name">
+                </div>
+                
+                <!-- Email Field -->
+                <div>
+                    <label for="email" class="block text-sm font-medium text-text-light mb-2">Email:</label>
+                    <input type="email" id="email" name="email" required
+                           class="w-full px-4 py-3 rounded-lg border-2 border-primary-gold/50 bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-gold transition duration-150"
+                           placeholder="your.email@example.com">
+                </div>
+
+                <!-- Phone Field -->
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-text-light mb-2">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           class="w-full px-4 py-3 rounded-lg border-2 border-primary-gold/50 bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-gold transition duration-150"
+                           placeholder="(123) 456-7890">
+                </div>
+                
+                <!-- How did you hear about us? Field -->
+                <div>
+                    <label for="source" class="block text-sm font-medium text-text-light mb-2">How did you hear about us? (Optional):</label>
+                    <select id="source" name="source"
+                            class="w-full px-4 py-3 rounded-lg border-2 border-primary-gold/50 bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-primary-gold transition duration-150">
+                        <option value="">Select an option</option>
+                        <option value="social">Social Media</option>
+                        <option value="friend">Friend/Referral</option>
+                        <option value="advertisement">Magazine/Online Ad</option>
+                        <option value="previous">Previous Attendee</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" id="submit-button"
+                        class="w-full px-6 py-3 text-xl font-bold uppercase tracking-wider rounded-full shadow-xl transition duration-300 transform hover:scale-[1.02] active:scale-[0.98]
+                               bg-primary-gold text-bg-deep border-2 border-primary-gold hover:bg-yellow-700">
+                    Register Now
+                </button>
+
+                <!-- Submission Message (Hidden initially) -->
+                <p id="submission-message" class="text-center text-lg text-green-400 hidden mt-4">
+                    Thank you for registering! We look forward to seeing you at the exhibition.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8 px-4 border-t border-primary-gold/30">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-sm text-gray-400">
+            
+            <!-- Links -->
+            <div class="space-x-4">
+                <a href="#" class="hover:text-primary-gold transition duration-150">Privacy Policy</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-primary-gold transition duration-150">Terms & Conditions</a>
+            </div>
+
+            <!-- Copyright -->
+            <p>&copy; 2025 Mandya Heritage Jewels. All Rights Reserved.</p>
+            
+            <!-- Social Icons -->
+            <div class="flex space-x-4">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="text-gray-400 hover:text-primary-gold transition duration-150">
+                    <i data-lucide="facebook" class="icon-size-24"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="text-gray-400 hover:text-primary-gold transition duration-150">
+                    <i data-lucide="instagram" class="icon-size-24"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter/X" class="text-gray-400 hover:text-primary-gold transition duration-150">
+                    <i data-lucide="twitter" class="icon-size-24"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for form handling and Lucide Icons -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Simple Form Submission Simulation
+        document.getElementById('interest-form').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent actual form submission
+            
+            const form = event.target;
+            const submitButton = document.getElementById('submit-button');
+            const messageElement = document.getElementById('submission-message');
+
+            // Simple validation check (already handled by 'required' attribute, but good practice)
+            if (!form.name.value || !form.email.value) {
+                alert('Please fill in both your Name and Email address.');
+                return;
+            }
+
+            // Simulate form submission process
+            submitButton.textContent = 'Registering...';
+            submitButton.disabled = true;
+
+            setTimeout(() => {
+                // Reset form fields
+                form.reset();
+                
+                // Update button and show success message
+                submitButton.textContent = 'Registration Complete';
+                submitButton.classList.add('bg-green-600', 'hover:bg-green-700');
+                submitButton.classList.remove('bg-primary-gold', 'hover:bg-yellow-700');
+                
+                messageElement.classList.remove('hidden');
+
+                // Revert button state after a few seconds
+                setTimeout(() => {
+                    submitButton.textContent = 'Register Now';
+                    submitButton.disabled = false;
+                    submitButton.classList.remove('bg-green-600', 'hover:bg-green-700');
+                    submitButton.classList.add('bg-primary-gold', 'hover:bg-yellow-700');
+                    messageElement.classList.add('hidden');
+                }, 4000);
+
+            }, 1500); // 1.5 second delay to simulate network latency
+        });
+
+        // Simple custom message box function (replacing alert/confirm)
+        function alert(message) {
+            const container = document.createElement('div');
+            container.style.cssText = `
+                position: fixed; top: 20px; right: 20px; max-width: 350px; padding: 15px 25px;
+                background-color: #8B0000; color: #F5F5DC; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                z-index: 10000; font-family: 'Inter', sans-serif; opacity: 0; transition: opacity 0.3s ease-in-out;
+            `;
+            container.textContent = message;
+            document.body.appendChild(container);
+
+            // Fade in
+            setTimeout(() => container.style.opacity = 1, 10);
+            
+            // Fade out and remove after 3 seconds
+            setTimeout(() => {
+                container.style.opacity = 0;
+                setTimeout(() => container.remove(), 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
